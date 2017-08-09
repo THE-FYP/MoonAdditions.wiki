@@ -1,5 +1,4 @@
-Functions
----------
+# Functions
 
 ## set_vehicle_model_alpha
 ```lua
@@ -224,8 +223,7 @@ Returns `nil` on failure.
 draw_text(string text, float x, float y, [uint style, float width, float height, uint align, float wrap, bool proportional, bool justify, int text_r, int text_g, int text_b, int text_a, uint outline, uint shadow, int shadow_r, int shadow_g, int shadow_b, int shadow_a, bool background, int background_r, int background_g, int background_b, int background_a])
 ```
 
-Enums
------
+# Enums
 ## car_light
 - `FRONT_LEFT`
 - `FRONT_RIGHT`
