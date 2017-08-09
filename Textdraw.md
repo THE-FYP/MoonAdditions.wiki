@@ -101,3 +101,15 @@ int r, int g, int b, int a = textdraw:get_background_color()
 ```lua
 int r, int g, int b, int a = textdraw:get_shadow_color()
 ```
+
+# Enum
+## font_align
+- `CENTER`
+- `LEFT`
+- `RIGHT`
+
+## font_style
+- `GOTHIC`
+- `SUBTITLES`
+- `MENU`
+- `PRICEDOWN`
