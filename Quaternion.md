@@ -101,7 +101,7 @@ float w = quat.w
 ```
 
 # Enums
-## Enum op_combine_type
+## op_combine_type
 - `REPLACE`
 - `PRE_CONCAT`
 - `POST_CONCAT`
