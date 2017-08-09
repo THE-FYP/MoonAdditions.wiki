@@ -99,3 +99,9 @@ float z = quat.z
 ```lua
 float w = quat.w
 ```
+
+# Enums
+## Enum op_combine_type
+- `REPLACE`
+- `PRE_CONCAT`
+- `POST_CONCAT`
