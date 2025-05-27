@@ -231,14 +231,14 @@ draw_text(string text, float x, float y, [uint style, float width, float height,
 - `REAR_LEFT`
 
 ## collision_check_flag
-- `DEFAULT`
-- `ADDITIVE`
-- `INVCOLOR`
-- `OIL_1`
-- `OIL_2`
-- `OIL_3`
-- `OIL_4`
-- `OIL_5`
+- `VEHICLES`
+- `PEDS`
+- `BUILDINGS`
+- `OBJECTS`
+- `DUMMIES`
+- `SEE_THROUGH`
+- `SHOOT_THROUGH`
+- `IGNORE_SOME_OBJECTS`
 
 ## corona_texture
 - `STAR`
