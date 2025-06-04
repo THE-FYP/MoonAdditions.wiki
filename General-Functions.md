@@ -63,7 +63,7 @@ float health = get_char_max_health(Ped handle)
 
 ## get_circles_intersection
 ```lua
-bool result, float x1, float y1, float x2, float y2 = get_circles_intersection(float x1, float y1, floar radius1, float x2, float y2, float radius2)
+bool result, float x1, float y1, float x2, float y2 = get_circles_intersection(float x1, float y1, float radius1, float x2, float y2, float radius2)
 ```
 
 ## get_model_txd_id
