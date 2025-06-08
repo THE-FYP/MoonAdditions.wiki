@@ -166,13 +166,13 @@ int sfx_volume, int radio_volume = get_game_volume()
 
 ## get_collision_between_points
 ```lua
-table collision = get_collision_between_points(float origin_x, float origin_y, floar origin_z, float target_x, float target_y, float target_z, [table<string=bool> flags, uint ignore_entity_ptr])
+table collision = get_collision_between_points(float origin_x, float origin_y, float origin_z, float target_x, float target_y, float target_z, [table<string=bool> flags, uint ignore_entity_ptr])
 ```
 Returns `nil` on failure.
 
 ## draw_spotlight
 ```lua
-draw_spotlight(float origin_x, float origin_y, floar origin_z, float target_x, float target_y, float target_z, float base_radius, float target_radius, bool shadow, float shadow_intensity)
+draw_spotlight(float origin_x, float origin_y, float origin_z, float target_x, float target_y, float target_z, float base_radius, float target_radius, bool shadow, float shadow_intensity)
 ```
 
 ## draw_rect
